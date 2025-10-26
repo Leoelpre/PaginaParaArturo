@@ -1,0 +1,346 @@
+#Encabezado {
+    height: 50px;
+    width: 100%;
+    background-color: cornflowerblue;
+}
+#sonicicon{
+    height: 40px;
+    width: 40px;
+    margin-left: 80%;
+}
+#Info{
+    font-size: 20px;
+    font-style: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    background-color: cornflowerblue;
+    padding: 50px;
+    margin: 20px
+    
+    
+}
+#Titulo{
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+#miModal  .modal-header{
+    background-color: black;
+    color: red;
+    font-style: bold;
+    text-align: center;
+
+}
+#miModal  .modal-body{
+    background-color: black;
+    color: red;
+    font-style: bold;
+    text-align: center;
+
+}
+
+#miModal .modaltext{
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: bold;
+    color: rgb(255, 154, 154);
+
+}
+#miModal{
+    margin-top: 250px;
+    
+}
+#fila{
+
+    padding: 30px;
+    margin: 30px;
+
+}
+body{
+    background-image: url('fondo.jpeg');
+}
+img{
+    cursor: pointer;
+}
+#miModal2  .modal-header{
+    background-color: black;
+    color: red;
+    font-style: bold;
+    text-align: center;
+}
+#miModal2  .modal-body{
+    background-color: black;
+    color: red;
+    font-style: bold;
+    text-align: center;
+}
+#miModal2 .modaltext{
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: bold;
+    color: rgb(255, 154, 154);
+}
+#miModal3{
+    margin-top: 250px;  
+}
+
+#miModal3  .modal-header{
+    background-color: black;
+    color: red;
+    font-style: bold;
+    text-align: center;
+}
+#miModal3  .modal-body{
+    background-color: black;
+    color: red;
+    font-style: bold;
+    text-align: center;
+}
+#miModal3 .modaltext{
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: bold;
+    color: rgb(255, 154, 154);
+}
+#miModal3{
+    margin-top: 250px;  
+}
+
+#miModal4  .modal-header{
+    background-color: black;
+    color: red;
+    font-style: bold;
+    text-align: center;
+}
+#miModal4  .modal-body{
+    background-color: black;
+    color: red;
+    font-style: bold;
+    text-align: center;
+}
+#miModal4 .modaltext{
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: bold;
+    color: rgb(255, 154, 154);
+}
+#miModal4{
+    margin-top: 250px;  
+}
+
+#miModal5  .modal-header{
+    background-color: black;
+    color: red;
+    font-style: bold;
+    text-align: center;
+}
+#miModal5  .modal-body{
+    background-color: black;
+    color: red;
+    font-style: bold;
+    text-align: center;
+}
+#miModal5 .modaltext{
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: bold;
+    color: rgb(255, 154, 154);
+}
+#miModal5{
+    margin-top: 250px;  
+}
+
+#miModal6  .modal-header{
+    background-color: black;
+    color: red;
+    font-style: bold;
+    text-align: center;
+}
+#miModal6  .modal-body{
+    background-color: black;
+    color: red;
+    font-style: bold;
+    text-align: center;
+}
+#miModal6 .modaltext{
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: bold;
+    color: rgb(255, 154, 154);
+}
+#miModal6{
+    margin-top: 250px;  
+}
+
+#miModal7  .modal-header{
+    background-color: black;
+    color: red;
+    font-style: bold;
+    text-align: center;
+}
+#miModal7  .modal-body{
+    background-color: black;
+    color: red;
+    font-style: bold;
+    text-align: center;
+}
+#miModal7 .modaltext{
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: bold;
+    color: rgb(255, 154, 154);
+}
+#miModal7{
+    margin-top: 250px;  
+}
+
+#miModal8  .modal-header{
+    background-color: black;
+    color: red;
+    font-style: bold;
+    text-align: center;
+}
+#miModal8  .modal-body{
+    background-color: black;
+    color: red;
+    font-style: bold;
+    text-align: center;
+}
+#miModal8 .modaltext{
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: bold;
+    color: rgb(255, 154, 154);
+}
+#miModal8{
+    margin-top: 250px;  
+}
+
+#miModal9  .modal-header{
+    background-color: black;
+    color: red;
+    font-style: bold;
+    text-align: center;
+}
+#miModal9  .modal-body{
+    background-color: black;
+    color: red;
+    font-style: bold;
+    text-align: center;
+}
+#miModal9 .modaltext{
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: bold;
+    color: rgb(255, 154, 154);
+}
+#miModal9{
+    margin-top: 250px;  
+}
+
+#miModal10 .modal-header{
+    background-color: black;
+    color: red;
+    font-style: bold;
+    text-align: center;
+}
+#miModal10  .modal-body{
+    background-color: black;
+    color: red;
+    font-style: bold;
+    text-align: center;
+}
+#miModal10 .modaltext{
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: bold;
+    color: rgb(255, 154, 154);
+}
+#miModal10{
+    margin-top: 250px;  
+}
+#miModal11  .modal-header{
+    background-color: black;
+    color: red;
+    font-style: bold;
+    text-align: center;
+}
+#miModal11  .modal-body{
+    background-color: black;
+    color: red;
+    font-style: bold;
+    text-align: center;
+}
+#miModal11 .modaltext{
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: bold;
+    color: rgb(255, 154, 154);
+}
+#miModal11{
+    margin-top: 250px;  
+}
+#miModal12  .modal-header{
+    background-color: black;
+    color: red;
+    font-style: bold;
+    text-align: center;
+}
+#miModal12  .modal-body{
+    background-color: black;
+    color: red;
+    font-style: bold;
+    text-align: center;
+}
+#miModal12 .modaltext{
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: bold;
+    color: rgb(255, 154, 154);
+}
+#miModal12{
+    margin-top: 250px;  
+}
+#miModal13  .modal-header{
+    background-color: black;
+    color: red;
+    font-style: bold;
+    text-align: center;
+}
+#miModal13  .modal-body{
+    background-color: black;
+    color: red;
+    font-style: bold;
+    text-align: center;
+}
+#miModal13 .modaltext{
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: bold;
+    color: rgb(255, 154, 154);
+}
+#miModal13{
+    margin-top: 250px;  
+}
+#miModal14  .modal-header{
+    background-color: black;
+    color: red;
+    font-style: bold;
+    text-align: center;
+}
+#miModal14  .modal-body{
+    background-color: black;
+    color: red;
+    font-style: bold;
+    text-align: center;
+}
+#miModal14 .modaltext{
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: bold;
+    color: rgb(255, 154, 154);
+}
+#miModal14{
+    margin-top: 250px;  
+}
